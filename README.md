@@ -17,7 +17,4 @@
 3. Нажать F5
 
 ## 📸 Скриншоты
-(вставь сюда картинки)
-
-## 📄 Лицензия
-MIT
+<img width="840" height="571" alt="Снимок экрана 2026-04-17 211604" src="https://github.com/user-attachments/assets/e4a39970-77dd-4a30-9073-13aadd7167b9" />
